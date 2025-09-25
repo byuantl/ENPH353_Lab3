@@ -40,10 +40,10 @@ class LineFollowerPID:
 
 		self.cmd_vel = Twist()
 		
-		self.speed = 0.2
+		self.speed = 1.0
 
 		# PID coefficients
-		self.Kp = 0.01   # Proportional gain
+		self.Kp = 0.05   # Proportional gain
 		self.Ki = 0.0  # Integral gain
 		self.Kd = 0.01  # Derivative gain
 
